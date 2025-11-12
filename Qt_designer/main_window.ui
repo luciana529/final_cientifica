@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ui version="4.0">
+<class>MainWindow</class>
+<widget class="QMainWindow" name="MainWindow">
+<property name="geometry">
+<rect>
+<x>0</x>
+<y>0</y>
+<width>1000</width>
+<height>700</height>
+</rect>
+</property>
+<property name="windowTitle">
+<string>Sistema de Inscripción Académica</string>
+</property>
+<widget class="QWidget" name="central_widget">
+<layout class="QHBoxLayout" name="horizontalLayout">
+<item>
+<widget class="QWidget" name="control_panel" native="true">
+<property name="sizePolicy">
+<sizepolicy hsizetype="Fixed" vsizetype="Preferred">
+<horstretch>0</horstretch>
+<verstretch>0</verstretch>
+</sizepolicy>
+</property>
+<property name="minimumSize">
+<size>
+<width>300</width>
+<height>0</height>
+</size>
+</property>
+<property name="maximumSize">
+<size>
+<width>300</width>
+<height>16777215</height>
+</size>
+</property>
+<layout class="QVBoxLayout" name="verticalLayout">
+<item>
+<widget class="QLabel" name="label_panel_title">
+<property name="text">
+<string>Panel de Control</string>
+</property>
+<property name="alignment">
+<set>Qt::AlignCenter</set>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="label_assign_title">
+<property name="text">
+<string>Inscripción Rápida</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="label_student">
+<property name="text">
+<string>Alumno:</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QComboBox" name="combo_student">
+<property name="placeholderText">
+<string>Seleccione un estudiante</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="label_course">
+<property name="text">
+<string>Curso:</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QComboBox" name="combo_course">
+<property name="placeholderText">
+<string>Seleccione un curso</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="btn_enroll">
+<property name="text">
+<string>Inscribir Estudiante</string>
+</property>
+</widget>
+</item>
+<item>
+<spacer name="verticalSpacer_3">
+<property name="orientation">
+<enum>Qt::Vertical</enum>
+</property>
+<property name="sizeType">
+<enum>QSizePolicy::Fixed</enum>
+</property>
+<property name="sizeHint" stdset="0">
+<size>
+<width>20</width>
+<height>20</height>
+</size>
+</property>
+</spacer>
+</item>
+<item>
+<widget class="QLabel" name="label_filter_title">
+<property name="text">
+<string>Filtrar Inscripciones</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="label_filter_student">
+<property name="text">
+<string>Buscar Alumno (Nombre/Apellido):</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLineEdit" name="txt_filter_student">
+<property name="placeholderText">
+<string>Escriba para filtrar</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="label_filter_course">
+<property name="text">
+<string>Buscar Curso (Nombre/Código):</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLineEdit" name="txt_filter_course">
+<property name="placeholderText">
+<string>Escriba para filtrar</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="btn_clear_filters">
+<property name="text">
+<string>Mostrar Todo / Limpiar Filtros</string>
+</property>
+</widget>
+</item>
+<item>
+<spacer name="verticalSpacer_2">
+<property name="orientation">
+<enum>Qt::Vertical</enum>
+</property>
+<property name="sizeType">
+<enum>QSizePolicy::Fixed</enum>
+</property>
+<property name="sizeHint" stdset="0">
+<size>
+<width>20</width>
+<height>20</height>
+</size>
+</property>
+</spacer>
+</item>
+<item>
+<widget class="QPushButton" name="btn_new_student">
+<property name="text">
+<string>Inscribir Nuevo Alumno</string>
+</property>
+</widget>
+</item>
+<item>
+<spacer name="verticalSpacer">
+<property name="orientation">
+<enum>Qt::Vertical</enum>
+</property>
+<property name="sizeHint" stdset="0">
+<size>
+<width>20</width>
+<height>40</height>
+</size>
+</property>
+</spacer>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QWidget" name="data_view_widget" native="true">
+<layout class="QVBoxLayout" name="verticalLayout_2">
+<item>
+<widget class="QLabel" name="label_table_title">
+<property name="text">
+<string>Listado Completo de Inscripciones</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QTableWidget" name="table_enrollments"/>
+</item>
+</layout>
+</widget>
+</item>
+</layout>
+</widget>
+<widget class="QMenuBar" name="menubar"/>
+<widget class="QStatusBar" name="statusbar"/>
+</widget>
+<resources/>
+<connections/>
+</ui>
